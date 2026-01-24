@@ -74,6 +74,7 @@ Response: [AI根據餐廳評論生成的回答]
 
 Enter your question:(or 'exit' to quit): exit
 ```
+![alt text](demo_screenshot-1.png)
 
 ## 使用說明
 
